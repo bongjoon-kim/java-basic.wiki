@@ -7,6 +7,8 @@
   4. Head first design patterns (에릭 프리먼) - GoF의 디자인 패턴의 부족한 부분을 보충
   5. 리팩토링 (마틴 파울러) - 코드의 품질개선
 
+  UML서적: 표준 객체 모델링 언어 입문(UML Distilled) / 마틴 파울러
+
 ## 프론트 엔드 기술
   1. [http://www.w3schools.com/html/](http://www.w3schools.com/html/) : 예제를 통해 HTML과 CSS 공부
   2. 자바스크립트+jQuery 완전정복 스터디 1 ~ 3 
