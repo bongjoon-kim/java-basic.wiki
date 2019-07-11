@@ -2,12 +2,13 @@
 
 ## 자바 고급 기술자가 되기 위해 공부할 책들 - 순서대로 공부
   1. 자바의 정석 (남궁성) - 기본문법에서 스위, 쓰레드, 소켓까지
-  2. UML 실전에서는 이것만 쓴다 (로버트 c 마틴) - 객체지향설계 관련 SOLID 원칙
+  2. UML 실전에서는 이것만 쓴다 (로버트 c 마틴) - 객체지향설계 관련 SOLID 원칙<br>
+     UML서적: 표준 객체 모델링 언어 입문(UML Distilled) / 마틴 파울러
   3. GoF의 디자인 패턴 (에릭 감마 등) - 디자인 패턴의 바이블
   4. Head first design patterns (에릭 프리먼) - GoF의 디자인 패턴의 부족한 부분을 보충
   5. 리팩토링 (마틴 파울러) - 코드의 품질개선
 
-  UML서적: 표준 객체 모델링 언어 입문(UML Distilled) / 마틴 파울러
+  
 
 ## 프론트 엔드 기술
   1. [http://www.w3schools.com/html/](http://www.w3schools.com/html/) : 예제를 통해 HTML과 CSS 공부
